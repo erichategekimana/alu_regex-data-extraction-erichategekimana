@@ -1,0 +1,8 @@
+Contact us at user@example.com or firstname.lastname@company.co.uk.
+Visit our website: https://www.example.com or https://subdomain.example.org/page
+Call us: (123) 456-7890 or 123-456-7890 or 123.456.7890
+Pay with card: 1234 5678 9012 3456 or 1234-5678-9012-3456
+Meeting at 14:30 and another at 2:30 PM
+HTML sample: <p> or <div class="example"> or <img src="image.jpg" alt="discription">
+Trending: #Example #ThisIsAHashtag
+Total cost: $19.99 or $1,234.56
