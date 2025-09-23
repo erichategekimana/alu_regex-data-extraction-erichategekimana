@@ -11,16 +11,18 @@ hashtag_pattern = r'#\w+'
 currency_pattern = r'\$\d{1,3}(?:,\d{3})*(?:\.\d{2})?'
 
 
-# Import and read file where data contain
+# Import and read the file where data is contained
 
 try:
     with open('test_data.txt', 'r') as file:
         text = file.read()
 except FileNotFoundError:
     print("Error: test_data.txt not found in the same folder as this script.")
+    print()
     exit()
 
 # Extract information from the file(text)
+# Here, we used a dictionary for better control of the results
 data = {
     "Emails": re.findall(email_pattern, text),
     "URLs": re.findall(url_pattern, text),
@@ -34,7 +36,7 @@ data = {
 
 
 # print result for user
-# for better and clean result, we're using loop to go through each item
+# for better and cleaner results, we're using a loop to go through each item one by one
 
 print()
 print()
