@@ -37,6 +37,7 @@ data = {
 # for better and clean result, we're using loop to go through each item
 
 print()
+print()
 for key, value in data.items():
     if value:   # it will print only if matches exist
         print(f"{key}:")
@@ -44,4 +45,5 @@ for key, value in data.items():
             print(f"  - {item}")
     else:
         print(f"{key}: No matches found")
+print()
 print()
